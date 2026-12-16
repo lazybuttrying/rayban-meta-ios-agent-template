@@ -1,0 +1,24 @@
+import Foundation
+// Copy this file into Glasses/ as MetaDATGlassesService.swift after adding
+// MWDATCore and MWDATCamera for a pinned SDK version.
+//
+// Fill each TODO from the official sample app for that exact version.
+// Do not guess SDK symbols from older blog posts.
+
+final class MetaDATGlassesService: GlassesService, @unchecked Sendable {
+    func connectionState() async -> GlassesConnectionState {
+        // TODO: Return the selected device state from MWDATCore.
+        return .disconnected
+    }
+
+    func capturePhoto() async throws -> CapturedPhoto {
+        // TODO:
+        // 1. Verify registration and camera permission.
+        // 2. Start a device session.
+        // 3. Start the camera stream or standalone photo capture.
+        // 4. Return JPEG data as CapturedPhoto.
+        // 5. Stop the stream and end the session in all paths.
+        // 6. Map SDK errors to AppError.
+        throw AppError.glassesNotConnected
+    }
+}

@@ -1,0 +1,12 @@
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+Config.local.xcconfig
+Secrets.swift
+.env
+.env.*
+!.env.example
