@@ -2,8 +2,8 @@ import AppIntents
 import Foundation
 
 struct AddInboxItemIntent: AppIntent {
-    static var title: LocalizedStringResource = "Add to Glasses Inbox"
-    static var description = IntentDescription(
+    static let title: LocalizedStringResource = "Add to Glasses Inbox"
+    static let description = IntentDescription(
         "Adds text to the glasses notification inbox for triage and spoken digest."
     )
 

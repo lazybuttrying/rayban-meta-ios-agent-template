@@ -1,0 +1,374 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		34C82949BFB71B40EFC80417 /* AddInboxItemIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7E889495A870A3610D6AE06 /* AddInboxItemIntent.swift */; };
+		6164E378BE85A428B74F556E /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F088E1B0110F20830CDB5228 /* AppModel.swift */; };
+		280CCCC87B27BB4189D83CBB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE9377E4D7EB470AB6143B5C /* ContentView.swift */; };
+		64486E845700E7958DD96ABF /* RayBanMetaAgentApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C21C7907B62C5A0FD911D78E /* RayBanMetaAgentApp.swift */; };
+		28E1A2FE108B61212BC466DC /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0085A08CAB752B63A83B7796 /* Models.swift */; };
+		A12FB00FCA8EF2729992E22A /* TextTrimming.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67EEB31463483D90582E3212 /* TextTrimming.swift */; };
+		98FB6D291A5D36B6BE72FFE4 /* GlassesService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFCED3781919F5063D39C0E7 /* GlassesService.swift */; };
+		0E795D601F956855A0F44B64 /* VisionProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB247EF4EF1ED3747F55F6F /* VisionProvider.swift */; };
+		DC892BBD7E034C989144594D /* Tools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68D85A819E2340C98F41D890 /* Tools.swift */; };
+		7B64816999588088D600A724 /* NotificationInbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D2BA0D47852030CA48805B9 /* NotificationInbox.swift */; };
+		456B6753F476B3711375AE2E /* SpeechServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = E79ECEE0CA8E6F57048ABD0F /* SpeechServices.swift */; };
+		D0D8B2E7EF57804916123C2D /* TemplateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EE9E2A9DFEA46D069DEAE4B /* TemplateTests.swift */; };
+		D41F6388DA3DAA87EE64A46F /* RayBanMetaAgent.app in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 9F175B98D7516620A7EFC3FA /* RayBanMetaAgent.app */; };
+		B7E889495A870A3610D6AE06 /* AddInboxItemIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddInboxItemIntent.swift; sourceTree = "<group>"; };
+		F088E1B0110F20830CDB5228 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		FE9377E4D7EB470AB6143B5C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		C21C7907B62C5A0FD911D78E /* RayBanMetaAgentApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RayBanMetaAgentApp.swift; sourceTree = "<group>"; };
+		0085A08CAB752B63A83B7796 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		67EEB31463483D90582E3212 /* TextTrimming.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextTrimming.swift; sourceTree = "<group>"; };
+		CFCED3781919F5063D39C0E7 /* GlassesService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassesService.swift; sourceTree = "<group>"; };
+		5BB247EF4EF1ED3747F55F6F /* VisionProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionProvider.swift; sourceTree = "<group>"; };
+		68D85A819E2340C98F41D890 /* Tools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tools.swift; sourceTree = "<group>"; };
+		9D2BA0D47852030CA48805B9 /* NotificationInbox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationInbox.swift; sourceTree = "<group>"; };
+		E79ECEE0CA8E6F57048ABD0F /* SpeechServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechServices.swift; sourceTree = "<group>"; };
+		0EE9E2A9DFEA46D069DEAE4B /* TemplateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateTests.swift; sourceTree = "<group>"; };
+		AD3BE44B56596DC8DD0AA435 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		9F175B98D7516620A7EFC3FA /* RayBanMetaAgent.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RayBanMetaAgent.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		65DE82DB37D40C6E3FF3B7FD /* RayBanMetaAgentTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RayBanMetaAgentTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FD4B53768B1618CC75DD100A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B7E889495A870A3610D6AE06 /* AddInboxItemIntent.swift */,
+				F088E1B0110F20830CDB5228 /* AppModel.swift */,
+				FE9377E4D7EB470AB6143B5C /* ContentView.swift */,
+				C21C7907B62C5A0FD911D78E /* RayBanMetaAgentApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		85D2CFD0F0F7CC4349BC7B84 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				0085A08CAB752B63A83B7796 /* Models.swift */,
+				67EEB31463483D90582E3212 /* TextTrimming.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		835C07DEEB1B526BB054AC64 /* Glasses */ = {
+			isa = PBXGroup;
+			children = (
+				CFCED3781919F5063D39C0E7 /* GlassesService.swift */,
+			);
+			path = Glasses;
+			sourceTree = "<group>";
+		};
+		31AB7D4BE6EEB780E2909928 /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				5BB247EF4EF1ED3747F55F6F /* VisionProvider.swift */,
+			);
+			path = AI;
+			sourceTree = "<group>";
+		};
+		0F8AE22FC93F95374076AA9E /* Agent */ = {
+			isa = PBXGroup;
+			children = (
+				68D85A819E2340C98F41D890 /* Tools.swift */,
+			);
+			path = Agent;
+			sourceTree = "<group>";
+		};
+		361BEC4B4AF80A426F2573C8 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				9D2BA0D47852030CA48805B9 /* NotificationInbox.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		B3BA2DB25DB389E844F1028B /* Speech */ = {
+			isa = PBXGroup;
+			children = (
+				E79ECEE0CA8E6F57048ABD0F /* SpeechServices.swift */,
+			);
+			path = Speech;
+			sourceTree = "<group>";
+		};
+		2241B5DB692077C6A3C353CF /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				0EE9E2A9DFEA46D069DEAE4B /* TemplateTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		78ABEEEA1EB148CEA7308093 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				AD3BE44B56596DC8DD0AA435 /* Info.plist */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		7CB4F5C86BC1495BE5275A82 = {
+			isa = PBXGroup;
+			children = (
+				FD4B53768B1618CC75DD100A /* App */,
+				85D2CFD0F0F7CC4349BC7B84 /* Core */,
+				835C07DEEB1B526BB054AC64 /* Glasses */,
+				31AB7D4BE6EEB780E2909928 /* AI */,
+				0F8AE22FC93F95374076AA9E /* Agent */,
+				361BEC4B4AF80A426F2573C8 /* Notifications */,
+				B3BA2DB25DB389E844F1028B /* Speech */,
+				2241B5DB692077C6A3C353CF /* Tests */,
+				78ABEEEA1EB148CEA7308093 /* Config */,
+				A5DC16AFAAF7D256BDD9FB3C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A5DC16AFAAF7D256BDD9FB3C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9F175B98D7516620A7EFC3FA /* RayBanMetaAgent.app */,
+				65DE82DB37D40C6E3FF3B7FD /* RayBanMetaAgentTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5571684F9A425F0063410106 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				34C82949BFB71B40EFC80417 /* AddInboxItemIntent.swift in Sources */,
+				6164E378BE85A428B74F556E /* AppModel.swift in Sources */,
+				280CCCC87B27BB4189D83CBB /* ContentView.swift in Sources */,
+				64486E845700E7958DD96ABF /* RayBanMetaAgentApp.swift in Sources */,
+				28E1A2FE108B61212BC466DC /* Models.swift in Sources */,
+				A12FB00FCA8EF2729992E22A /* TextTrimming.swift in Sources */,
+				98FB6D291A5D36B6BE72FFE4 /* GlassesService.swift in Sources */,
+				0E795D601F956855A0F44B64 /* VisionProvider.swift in Sources */,
+				DC892BBD7E034C989144594D /* Tools.swift in Sources */,
+				7B64816999588088D600A724 /* NotificationInbox.swift in Sources */,
+				456B6753F476B3711375AE2E /* SpeechServices.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7752CB6807EFD816656B071 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D0D8B2E7EF57804916123C2D /* TemplateTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7474A5C8E96C1348E89AD3F7 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		4A7038E4A87C41D16E1411BF /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		403C4A9F3FFBA92ADD8BE5F1 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		7C5E7A5675BEEB35000D9757 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		211FFEEEA55F99619E5D2EA3 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = E3435DDA2687639586BF0B70 /* RayBanMetaAgent */; targetProxy = 442D136F2CCA8363379B51AC /* PBXContainerItemProxy */; };
+		442D136F2CCA8363379B51AC /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */; proxyType = 1; remoteGlobalIDString = E3435DDA2687639586BF0B70; remoteInfo = RayBanMetaAgent; };
+		06125DCB1954C4F7EEE69894 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AACF5BDB2BC481EB947517D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C0DD1C3E4BFC124D878FE440 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				APP_SHORTCUTS_ENABLE_FLEXIBLE_MATCHING = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.raybanmetaagent;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		699FCDBED06EC64C8A6B513F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				APP_SHORTCUTS_ENABLE_FLEXIBLE_MATCHING = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.raybanmetaagent;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+		B1F05F06510EE3683971BC0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.raybanmetaagent.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RayBanMetaAgent.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RayBanMetaAgent";
+			};
+			name = Debug;
+		};
+		D7748B0D11C986601399B73D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.raybanmetaagent.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RayBanMetaAgent.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RayBanMetaAgent";
+			};
+			name = Release;
+		};
+		AD8DC1A475C1871509FE9877 /* Build configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				06125DCB1954C4F7EEE69894 /* Debug */,
+				AACF5BDB2BC481EB947517D5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5505F9AF814A7F0992DE2402 /* Build configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0DD1C3E4BFC124D878FE440 /* Debug */,
+				699FCDBED06EC64C8A6B513F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E5A230C5C352779E4F6499D2 /* Build configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1F05F06510EE3683971BC0B /* Debug */,
+				D7748B0D11C986601399B73D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E3435DDA2687639586BF0B70 /* RayBanMetaAgent */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5505F9AF814A7F0992DE2402 /* Build configuration list for PBXNativeTarget "RayBanMetaAgent" */;
+			buildPhases = (
+				5571684F9A425F0063410106 /* Sources */,
+				7474A5C8E96C1348E89AD3F7 /* Frameworks */,
+				4A7038E4A87C41D16E1411BF /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = RayBanMetaAgent;
+			productName = RayBanMetaAgent;
+			productReference = 9F175B98D7516620A7EFC3FA /* RayBanMetaAgent.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5DED2D04DB49D4091162647E /* RayBanMetaAgentTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E5A230C5C352779E4F6499D2 /* Build configuration list for PBXNativeTarget "RayBanMetaAgentTests" */;
+			buildPhases = (
+				F7752CB6807EFD816656B071 /* Sources */,
+				403C4A9F3FFBA92ADD8BE5F1 /* Frameworks */,
+				7C5E7A5675BEEB35000D9757 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = (
+				211FFEEEA55F99619E5D2EA3 /* PBXTargetDependency */,
+			);
+			name = RayBanMetaAgentTests;
+			productName = RayBanMetaAgentTests;
+			productReference = 65DE82DB37D40C6E3FF3B7FD /* RayBanMetaAgentTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					E3435DDA2687639586BF0B70 = {CreatedOnToolsVersion = 26.4;};
+					5DED2D04DB49D4091162647E = {CreatedOnToolsVersion = 26.4; TestTargetID = E3435DDA2687639586BF0B70;};
+				};
+			};
+			buildConfigurationList = AD8DC1A475C1871509FE9877 /* Build configuration list for PBXProject "RayBanMetaAgent" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = 7CB4F5C86BC1495BE5275A82;
+			productRefGroup = A5DC16AFAAF7D256BDD9FB3C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E3435DDA2687639586BF0B70 /* RayBanMetaAgent */,
+				5DED2D04DB49D4091162647E /* RayBanMetaAgentTests */,
+			);
+		};
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

@@ -26,6 +26,7 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.example.raybanmetaagent
         INFOPLIST_FILE: Config/Info.plist
         TARGETED_DEVICE_FAMILY: "1"
+        APP_SHORTCUTS_ENABLE_FLEXIBLE_MATCHING: NO
         ENABLE_PREVIEWS: YES
   RayBanMetaAgentTests:
     type: bundle.unit-test
